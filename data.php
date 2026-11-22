@@ -1,6 +1,7 @@
 <?php
 require_once 'koneksi.php';
 
+// Nur fahmi hidayat 250102055
 // Proses Hapus Data
 if (isset($_GET['hapus'])) {
     $id = (int) $_GET['hapus'];
