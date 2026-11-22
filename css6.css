@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  background-color: #f4f6fb;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 30px;
+  background-color: #1f3864;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+.menu {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* AREA KALKULATOR */
+
+.kalkulator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.kalkulator h2 {
+  margin-bottom: 8px;
+}
+
+/* KARTU KALKULATOR */
+
+.kartu {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 20px;
+  padding: 24px;
+  text-align: left;
+  border-radius: 8px;
+  background-color: wheat;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+}
+
+/* TOMBOL OPERASI */
+
+.tombol-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 12px 16px;
+  font-size: 18px;
+  background-color: #1f3864;
+  color: #f4f6fb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: aqua;
+}
+
+/* Tombol Hapus */
+
+.hapus {
+  width: 100%;
+}
+
+.hapus:hover {
+  background-color: aqua;
+}
+
+/* HASIL */
+.hasil {
+  margin-top: 18px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f3864;
+  text-align: center;
+}
+/* statistik */
+#statistik,
+#sifat-hasil {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  color: #1f3864;
+}
+/* Bantuan */
+#bantuan {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  padding: 24px;
+  background-color: aliceblue;
+  border: 1px solid purple;
+  border-radius: 8px;
+}
+
+#bantuan h2 {
+  margin-bottom: 12px;
+  color: #1f3864;
+}
+#bantuan ol {
+  padding-left: 24px;
+}
+#bantuan li {
+  margin-bottom: 8px;
+}
+/* footer */
+footer {
+  padding: 20px 34px;
+  text-align: center;
+  background-color: #1f3864;
+  color: #f4f6fb;
+  color: white;
+}
+
+/* Responsive */
+@media (max-widht: 480px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .kartu {
+    padding: 16px;
+  }
+  .tombol-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
