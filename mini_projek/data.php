@@ -1,5 +1,7 @@
 <?php
 require_once 'koneksi.php';
+require_once 'auth.php'; //digunakan untuk memanggil file auth.php agar halaman ini hanya bisa diakses oleh user yang sudah login
+session_start();
 
 // Nur fahmi hidayat 250102055
 // Proses Hapus Data
@@ -27,7 +29,12 @@ $hasil = mysqli_query($koneksi, $query);
             <ul class="menu">
                 <li><a href="#tentang">Tentang</a></li>
                 <li><a href="form_anggota.php">Tambah Data</a></li>
-                <li><a href="data.php">apabae</a></li>
+                    </form>
+                        <form action="logout.php" method="POST">
+                        <button type="submit" name="logout" onclick="return confirm('Yakin ingin logout?')">
+                            Logout
+                        </button>
+                    </form>
             </ul>
         </nav>
     </header>
@@ -62,7 +69,7 @@ $hasil = mysqli_query($koneksi, $query);
                             style="display:inline;">
                             <input type="hidden" name="id" value="<?= htmlspecialchars($baris['id']); ?>">
                             <button type="submit">Hapus</button>
-                        </form>
+                    
                     </td>
                 </tr>
                 <?php endwhile; ?>

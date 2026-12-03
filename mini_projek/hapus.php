@@ -1,10 +1,10 @@
 <?php
+// Nur fahmi hidayat 250102055
 require_once "koneksi.php";
 echo "ini hapus data";
 
 $id = $_POST['id'];
 echo $id;
-// if (!isset($id) || )
 
 $query = "DELETE FROM anggota WHERE id = ?";
 
@@ -19,8 +19,4 @@ if (mysqli_stmt_execute($stmt)){
 }else{
     die("Gagal hapus data" + mysqli_stmt_error($stmt));
 }
-
-
-
-
 ?>

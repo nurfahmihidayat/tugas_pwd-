@@ -1,23 +1,17 @@
 <?php
 // Nur fahmi hidayat 250102055
 require_once "koneksi.php";
-
 $id = $_GET['id']  ?? "";
-
 $query = "SELECT * FROM anggota WHERE id = ?";
 $stmt = mysqli_prepare($koneksi, $query);
 mysqli_stmt_bind_param($stmt, "i", $id);
 mysqli_stmt_execute($stmt);
 $result = mysqli_stmt_get_result($stmt);
-
 if (mysqli_num_rows($result) === 0){
     die ("Data Anggota Tidak di Temukan.");
 }
-
 $data = mysqli_fetch_assoc($result);
-
 ?>
-
 <!DOCTYPE html>
 <html lang="id">
 

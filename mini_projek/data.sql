@@ -7,3 +7,11 @@ CREATE TABLE anggota (
     jenis_anggota VARCHAR(30) NOT NULL,
     alamat TEXT NOT NULL
 );
+
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
+    username VARCHAR(11) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    nama_lengkap VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
