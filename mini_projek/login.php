@@ -7,10 +7,26 @@
     <title>Document</title>
     <link rel="stylesheet" href="form.css?v=2">
 
-
 </head>
 
 <body>
+       <header class="navbar">
+        <h1>Pendaftaran Perpustakaan</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="data.php">Liat data</a></li>
+                <li><a href="#panduan">Panduan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="wadah-logo">
+            <img src="pnc.png" alt="Logo PNC" class="logo">
+        </div>
+
+    
     <form action="proses_login.php" method="POST">
         <label>Username:</label><br>
         <input type="text" name="username" maxlength="50" required autofocus>
@@ -23,5 +39,6 @@
 
         <button type="submit" name="login"> LOGIN </button>
     </form>
+    </main>
 </body>
 </html>
