@@ -1,10 +1,9 @@
 <?php
 require_once "koneksi.php";
-
+// Nur fahmi dengan NIM 250102055
 $username = "admin";
 $password = "admin123";
 $nama_lengkap = "Administrator";
-
 
 $hash = password_hash($password, PASSWORD_DEFAULT);
 
@@ -17,7 +16,6 @@ if(mysqli_stmt_execute($stmt)){
 }else{
     echo "Gagal " . htmlspecialchars(mysqli_stmt_error($stmt));
 }
-
 
 
 ?>

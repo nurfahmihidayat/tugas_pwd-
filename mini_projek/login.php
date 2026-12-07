@@ -1,10 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Nur fahmi dengan NIM 250102055 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="form.css?v=2">
+
+
 </head>
+
 <body>
     <form action="proses_login.php" method="POST">
         <label>Username:</label><br>

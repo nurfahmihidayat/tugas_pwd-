@@ -1,24 +1,22 @@
 <?php
 session_start();
 require_once "koneksi.php";
-
+// Nur fahmi hidayat 250102055
 if($_SERVER['REQUEST_METHOD'] != 'POST' || !isset($_POST['login'])){
     header("Location: login.php");
     exit;
 }
-
 $username = trim($_POST['username'] ?? '');
-$password = $_POST['password'] ?? ''; // Dihapus isset() agar mengambil teks password asli
+$password = $_POST['password'] ?? '';
 
 $query = "SELECT id, username, password, nama_lengkap FROM users WHERE username = ?";
 $stmt = mysqli_prepare($koneksi, $query);
-mysqli_stmt_bind_param($stmt, "s", $username); // Ditambahkan untuk mengisi tanda tanya (?)
+mysqli_stmt_bind_param($stmt, "s", $username);
 mysqli_stmt_execute($stmt);
 
 $result = mysqli_stmt_get_result($stmt);
 $user = mysqli_fetch_assoc($result);
 mysqli_stmt_close($stmt);
-
 
 if($user && password_verify($password,$user['password'])){
     session_regenerate_id(true);
